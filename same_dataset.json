@@ -1,0 +1,18 @@
+{
+  "van_capacity_kg": 50,
+  "parcels": [
+    {"id": "P1", "weight": 10, "value": 60, "deadline": 4, "destination": "Zone_A"},
+    {"id": "P2", "weight": 20, "value": 100, "deadline": 2, "destination": "Zone_C"},
+    {"id": "P3", "weight": 30, "value": 120, "deadline": 6, "destination": "Zone_E"},
+    {"id": "P4", "weight": 15, "value": 80, "deadline": 1, "destination": "Zone_B"},
+    {"id": "P5", "weight": 25, "value": 90, "deadline": 3, "destination": "Zone_D"}
+  ],
+  "city_graph": {
+    "Depot": {"Zone_A": 4, "Zone_B": 8},
+    "Zone_A": {"Depot": 4, "Zone_B": 3, "Zone_C": 7},
+    "Zone_B": {"Depot": 8, "Zone_A": 3, "Zone_D": 5},
+    "Zone_C": {"Zone_A": 7, "Zone_D": 2, "Zone_E": 6},
+    "Zone_D": {"Zone_B": 5, "Zone_C": 2, "Zone_E": 4},
+    "Zone_E": {"Zone_C": 6, "Zone_D": 4}
+  }
+}
